@@ -1,0 +1,469 @@
+{
+  "name": "Automania — Enquiries and Studio",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "automania/enquiries",
+        "responseMode": "responseNode",
+        "options": {
+          "allowedOrigins": "https://automania.cloud"
+        }
+      },
+      "id": "424ebef4-356f-56a3-ae2d-c784a0215751",
+      "name": "Receive enquiry",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "ae21ac7e-da5e-5699-b771-8f3137fbd9bd"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "f3e72fde-3167-5ece-b1b6-4bf0810d2ca9",
+              "name": "operation",
+              "type": "string",
+              "value": "enquiry"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "f1a7a722-a72b-5b51-a0b5-6b152fbf3538",
+      "name": "Route enquiry",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        225,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "automania/studio/login",
+        "responseMode": "responseNode",
+        "options": {
+          "allowedOrigins": "https://automania.cloud"
+        }
+      },
+      "id": "a468684c-2d1d-501c-85ac-8f597d8179a3",
+      "name": "Staff sign-in",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        0,
+        180
+      ],
+      "webhookId": "a544e9e1-2873-5cc3-987e-16df3615dc4f"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "957c9192-46c1-59f2-8155-97ec14051497",
+              "name": "operation",
+              "type": "string",
+              "value": "login"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "1a463fdc-5afc-5255-a0d9-35e393a0eb64",
+      "name": "Route login",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        225,
+        180
+      ]
+    },
+    {
+      "parameters": {
+        "httpMethod": "GET",
+        "path": "automania/studio/records",
+        "responseMode": "responseNode",
+        "options": {
+          "allowedOrigins": "https://automania.cloud"
+        }
+      },
+      "id": "99d9f075-0e37-5860-ac42-650e3195bd8a",
+      "name": "Studio records",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        0,
+        360
+      ],
+      "webhookId": "cb5e1d83-1bcf-5198-97ac-1d29030b4862"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "2221efbe-d146-53db-901e-3216f8c8d56f",
+              "name": "operation",
+              "type": "string",
+              "value": "records"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "693715a3-1060-5af4-b4f4-e73f94149533",
+      "name": "Route records",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        225,
+        360
+      ]
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "automania/studio/save",
+        "responseMode": "responseNode",
+        "options": {
+          "allowedOrigins": "https://automania.cloud"
+        }
+      },
+      "id": "3d2dc2a1-2e2e-552f-9fb1-1ac2842f8b6a",
+      "name": "Save Studio record",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        0,
+        540
+      ],
+      "webhookId": "2758c181-0b94-5b2a-944c-962d4863a0ee"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "5bdac0d8-ea88-5af0-abd6-d0019e9f2681",
+              "name": "operation",
+              "type": "string",
+              "value": "save"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "7a94c027-e5c0-54a6-a8a3-2f41cb0d0aa3",
+      "name": "Route save",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        225,
+        540
+      ]
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "automania/studio/logout",
+        "responseMode": "responseNode",
+        "options": {
+          "allowedOrigins": "https://automania.cloud"
+        }
+      },
+      "id": "df27279b-687d-5c67-bcc1-9116b53339cd",
+      "name": "Staff sign-out",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        0,
+        720
+      ],
+      "webhookId": "83f5c6cd-6317-595e-bac1-36ff69379271"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "839239b5-fd6d-5396-b2e8-fc5a504be3b4",
+              "name": "operation",
+              "type": "string",
+              "value": "logout"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "0cc4c163-6073-5482-ae88-296b1900051e",
+      "name": "Route logout",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        225,
+        720
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "// n8n Code node, Run Once for Each Item. Route is assigned after the Webhook trigger.\n// Computed financial fields are rebuilt from editable inputs before storage.\nconst route = $json.operation;\nconst headers = $json.headers || {};\nconst access = String(headers.authorization || '');\nconst origin = String(headers.origin || '');\nconst source = $json.body ?? {};\nconst MONEY_LIMIT = 10000000000000;\nconst uuidPattern = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;\n\nfunction fail(message, status = 422) {\n  const error = new Error(message);\n  error.httpStatus = status;\n  throw error;\n}\n\nfunction object(value, label) {\n  if (!value || Array.isArray(value) || typeof value !== 'object') fail(label + ' must be an object.');\n  return value;\n}\n\nfunction field(obj, key, limit, required = false) {\n  const raw = obj[key] ?? '';\n  if (typeof raw !== 'string' || raw.length > limit || raw.includes('\\0')) fail('Check the ' + key + ' field.');\n  const value = raw.trim();\n  if (required && !value) fail('Complete the ' + key + ' field.');\n  return value;\n}\n\nfunction id(value, label, optional = false) {\n  if ((value === undefined || value === null || value === '') && optional) return '';\n  if (typeof value !== 'string' || !uuidPattern.test(value)) fail('Check ' + label + '.');\n  return value.toLowerCase();\n}\n\nfunction oneOf(value, options, label) {\n  if (!options.includes(value)) fail('Choose a valid ' + label + '.');\n  return value;\n}\n\nfunction number(value, min, max, label) {\n  if (!Number.isSafeInteger(value) || value < min || value > max) fail('Check ' + label + '.');\n  return value;\n}\n\nfunction date(value, label, optional = false) {\n  if (!value && optional) return '';\n  if (typeof value !== 'string' || !/^\\d{4}-\\d{2}-\\d{2}$/.test(value) || value.startsWith('0000')) fail('Check ' + label + '.');\n  const parsed = new Date(value + 'T12:00:00Z');\n  if (Number.isNaN(parsed.getTime()) || parsed.toISOString().slice(0, 10) !== value) fail('Check ' + label + '.');\n  return value;\n}\n\nfunction rows(value, label, max = 100, min = 0) {\n  if (!Array.isArray(value) || value.length < min || value.length > max) fail('Check ' + label + '.');\n  return value.map(row => object(row, label));\n}\n\nfunction email(value, required) {\n  if ((!value && required) || (value && !/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(value))) fail('Enter a valid email address.');\n  return value;\n}\n\nfunction phone(value, required) {\n  if ((!value && required) || (value && (!/^[+()\\d\\s.-]+$/.test(value) || value.replace(/\\D/g, '').length < 6))) {\n    fail('Enter a valid phone number.');\n  }\n  return value;\n}\n\nfunction enquiry(s) {\n  if (s.consent !== true || s.consentVersion !== '2026-11-25') fail('Confirm the current privacy notice.');\n  const preferredContact = oneOf(s.preferredContact, ['Email', 'Phone', 'WhatsApp'], 'contact method');\n  return {\n    submissionId: id(s.submissionId, 'submission ID'), fullName: field(s, 'fullName', 100, true),\n    businessName: field(s, 'businessName', 160, true), email: email(field(s, 'email', 254, true), true),\n    phone: phone(field(s, 'phone', 40), preferredContact !== 'Email'), industry: field(s, 'industry', 120),\n    service: field(s, 'service', 120), challenge: field(s, 'challenge', 3000, true),\n    currentSystems: field(s, 'currentSystems', 2000), preferredContact,\n    budget: field(s, 'budget', 100), additional: field(s, 'additional', 3000),\n    consent: true, consentVersion: s.consentVersion\n  };\n}\n\nconst narrativeKeys = {\n  letter: ['body', 'salutation', 'closing'],\n  proposal: ['summary', 'scope', 'deliverables', 'delivery', 'commercial', 'nextStep'],\n  agreement: ['parties', 'scope', 'responsibilities', 'commercial', 'duration', 'approval'],\n  handover: ['summary', 'deliverables', 'ownership', 'openItems', 'acceptance']\n};\nconst itemTypes = ['quotation', 'invoice', 'pro-forma'];\n\nfunction financialLines(record, input) {\n  record.dueDate = date(input.dueDate, 'due date', true);\n  if (record.dueDate && record.dueDate < record.date) fail('Due date precedes the document date.');\n  record.items = rows(input.items, 'line items', 100, 1).map(row => {\n    const quantity = row.quantity;\n    const thousandths = Math.round(quantity * 1000);\n    if (typeof quantity !== 'number' || !Number.isFinite(quantity) || quantity < .001 || quantity > 10000 ||\n        Math.abs(quantity * 1000 - thousandths) > 1e-7) fail('Check each line quantity.');\n    const unitCents = number(row.unitCents, 0, 100000000, 'unit price');\n    const lineCents = Math.floor((thousandths * unitCents + 500) / 1000);\n    return {description: field(row, 'description', 500, true), quantity, unitCents, lineCents};\n  });\n  record.subtotalCents = record.items.reduce((total, item) => total + item.lineCents, 0);\n  record.taxBasisPoints = number(input.taxBasisPoints ?? 0, 0, 10000, 'tax rate');\n  record.taxCents = Number((BigInt(record.subtotalCents) * BigInt(record.taxBasisPoints) + 5000n) / 10000n);\n  record.totalCents = record.subtotalCents + record.taxCents;\n  if (record.type === 'invoice') {\n    record.paidCents = number(input.paidCents ?? 0, 0, record.totalCents, 'amount paid');\n    record.balanceCents = record.totalCents - record.paidCents;\n    if (record.status === 'Paid' && (!record.totalCents || record.balanceCents)) fail('A paid invoice must be settled.');\n  }\n}\n\nfunction statement(record, input) {\n  record.periodStart = date(input.periodStart, 'statement start', true);\n  if (record.periodStart && record.periodStart > record.date) fail('The statement period ends before it starts.');\n  record.openingCents = number(input.openingCents ?? 0, -MONEY_LIMIT, MONEY_LIMIT, 'opening balance');\n  record.entries = rows(input.entries, 'statement entries', 100, 0).map(row => {\n    const when = date(row.date, 'entry date');\n    if (when > record.date || (record.periodStart && when < record.periodStart)) fail('An entry falls outside the statement period.');\n    const debitCents = number(row.debitCents, 0, MONEY_LIMIT, 'debit');\n    const creditCents = number(row.creditCents, 0, MONEY_LIMIT, 'credit');\n    if ((debitCents > 0) === (creditCents > 0)) fail('Each entry needs one debit or one credit.');\n    return {date: when, description: field(row, 'description', 500, true), debitCents, creditCents};\n  }).sort((a, b) => a.date.localeCompare(b.date));\n  const closing = record.entries.reduce((sum, row) => sum + row.debitCents - row.creditCents, record.openingCents);\n  record.totalCents = number(closing, -MONEY_LIMIT, MONEY_LIMIT, 'closing balance');\n}\n\nfunction businessDocument(s) {\n  const type = oneOf(s.type, [...itemTypes, 'receipt', 'statement', ...Object.keys(narrativeKeys)], 'document type');\n  const statuses = ['Draft', 'Issued', 'Void'];\n  if (type === 'invoice') statuses.push('Paid');\n  if (['quotation', 'proposal', 'agreement', 'handover'].includes(type)) statuses.push('Accepted');\n  const result = {\n    type, status: oneOf(s.status, statuses, 'document status'), reference: field(s, 'reference', 80, true),\n    clientId: id(s.clientId, 'client', true), recipient: field(s, 'recipient', 180, true),\n    recipientDetails: field(s, 'recipientDetails', 700), date: date(s.date, 'document date'),\n    subject: field(s, 'subject', 200, Object.hasOwn(narrativeKeys, type)), totalCents: 0\n  };\n  if (s.projectId) result.projectId = id(s.projectId, 'project');\n  if (Object.hasOwn(narrativeKeys, type)) {\n    const content = object(s.sections, 'Document sections');\n    result.sections = Object.fromEntries(narrativeKeys[type].map((key, index) => [key, field(content, key, 12000, index === 0)]));\n  } else {\n    result.notes = field(s, 'notes', 12000);\n    if (itemTypes.includes(type)) financialLines(result, s);\n    else if (type === 'statement') statement(result, s);\n    else {\n      result.amountCents = number(s.amountCents, 1, MONEY_LIMIT, 'amount received');\n      result.totalCents = result.amountCents;\n      result.paymentFor = field(s, 'paymentFor', 200, true);\n      result.paymentMethod = field(s, 'paymentMethod', 200, true);\n      result.paymentReference = field(s, 'paymentReference', 200);\n    }\n  }\n  if (s.totalCents !== undefined && s.totalCents !== result.totalCents) fail('Document totals changed. Check the preview and save again.');\n  return result;\n}\n\nfunction utf8Size(text) {\n  let size = 0;\n  for (const character of text) {\n    const cp = character.codePointAt(0);\n    size += cp < 128 ? 1 : cp < 2048 ? 2 : cp < 65536 ? 3 : 4;\n  }\n  return size;\n}\n\nfunction recordSave(s) {\n  const collection = oneOf(s.collection, ['enquiries', 'clients', 'projects', 'documents'], 'section');\n  const original = object(s.record, 'Record');\n  let record;\n  if (collection === 'enquiries') {\n    record = {status: oneOf(original.status, ['New', 'In review', 'Contacted', 'Closed'], 'enquiry status')};\n  } else if (collection === 'clients') {\n    record = {\n      name: field(original, 'name', 160, true), contact: field(original, 'contact', 100),\n      email: email(field(original, 'email', 254), false), phone: phone(field(original, 'phone', 40), false),\n      notes: field(original, 'notes', 3000)\n    };\n  } else if (collection === 'projects') {\n    const milestones = rows(original.milestones ?? [], 'milestones', 50).map(row => ({\n      id: id(row.id, 'milestone'), title: field(row, 'title', 200, true), due: date(row.due, 'milestone date', true),\n      status: oneOf(row.status, ['Open', 'Done'], 'milestone status')\n    }));\n    if (new Set(milestones.map(m => m.id)).size !== milestones.length) fail('Milestone IDs must be distinct.');\n    record = {\n      name: field(original, 'name', 160, true), clientId: id(original.clientId, 'client'),\n      status: oneOf(original.status, ['Planned', 'Active', 'On hold', 'Complete'], 'project status'),\n      deliverables: field(original, 'deliverables', 3000), actions: field(original, 'actions', 3000), milestones\n    };\n  } else {\n    record = businessDocument(original);\n  }\n  record.id = id(original.id, 'record ID');\n  return {\n    collection, record, expectedVersion: number(s.expectedVersion, 0, 2147483646, 'record version'),\n    mutationId: id(s.mutationId, 'change ID')\n  };\n}\n\nlet body = {};\nlet issue = {status: 0, message: ''};\ntry {\n  if (!['records', 'logout'].includes(route) && !/^application\\/json(?:\\s*;|$)/i.test(String(headers['content-type'] || ''))) {\n    fail('Use application/json.', 415);\n  }\n  object(source, 'Request');\n  const serialised = JSON.stringify(source);\n  if (utf8Size(serialised) > 393216) fail('Request is too large.', 413);\n  if (route === 'enquiry') body = enquiry(source);\n  if (route === 'save') body = recordSave(source);\n  if (route === 'login') {\n    const loginEmail = field(source, 'email', 254, true).toLowerCase();\n    if (typeof source.password !== 'string' || !source.password.length || source.password.includes('\\0') || utf8Size(source.password) > 72) {\n      fail('Check your sign-in details.', 401);\n    }\n    body = {email: email(loginEmail, true), password: source.password};\n  }\n} catch (error) {\n  // No request, password, token, database text or exception trace is echoed to the client.\n  issue = {status: error.httpStatus || 422, message: error.httpStatus ? error.message : 'Check your request.'};\n  body = {};\n}\nreturn {json: {operation: route, body, authorization: access.slice(0, 128), origin: origin.slice(0, 400), issue}};\n"
+      },
+      "id": "3a73a360-7e9c-5107-b040-05cef20cba07",
+      "name": "Validate request",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        495,
+        360
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "SELECT automania_private.handle($1::text, $2::jsonb, $3::text, $4::text, $5::jsonb) AS reply;",
+        "options": {
+          "queryReplacement": "={{ [$json.operation, JSON.stringify($json.body), $json.authorization, $json.origin, JSON.stringify($json.issue)] }}"
+        }
+      },
+      "id": "e8357795-2fec-55d2-8cd9-4f9af3565c09",
+      "name": "Automania database",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.6,
+      "position": [
+        740,
+        360
+      ],
+      "onError": "continueErrorOutput"
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ $json.reply.body }}",
+        "options": {
+          "responseCode": "={{ $json.reply.status }}",
+          "responseHeaders": {
+            "entries": [
+              {
+                "name": "Cache-Control",
+                "value": "no-store"
+              },
+              {
+                "name": "X-Content-Type-Options",
+                "value": "nosniff"
+              },
+              {
+                "name": "Vary",
+                "value": "Origin"
+              }
+            ]
+          }
+        }
+      },
+      "id": "235fb987-c36e-54da-a459-f44ebdd69a72",
+      "name": "Return result",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.4,
+      "position": [
+        990,
+        280
+      ]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "{\"error\": \"The service is temporarily unavailable. Please try again.\"}",
+        "options": {
+          "responseCode": 503,
+          "responseHeaders": {
+            "entries": [
+              {
+                "name": "Cache-Control",
+                "value": "no-store"
+              },
+              {
+                "name": "X-Content-Type-Options",
+                "value": "nosniff"
+              },
+              {
+                "name": "Vary",
+                "value": "Origin"
+              }
+            ]
+          }
+        }
+      },
+      "id": "4c9eaced-3f97-555f-9ebb-2ef3f6b7734a",
+      "name": "Return service unavailable",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.4,
+      "position": [
+        990,
+        470
+      ]
+    }
+  ],
+  "connections": {
+    "Receive enquiry": {
+      "main": [
+        [
+          {
+            "node": "Route enquiry",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Route enquiry": {
+      "main": [
+        [
+          {
+            "node": "Validate request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Staff sign-in": {
+      "main": [
+        [
+          {
+            "node": "Route login",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Route login": {
+      "main": [
+        [
+          {
+            "node": "Validate request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Studio records": {
+      "main": [
+        [
+          {
+            "node": "Route records",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Route records": {
+      "main": [
+        [
+          {
+            "node": "Validate request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Save Studio record": {
+      "main": [
+        [
+          {
+            "node": "Route save",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Route save": {
+      "main": [
+        [
+          {
+            "node": "Validate request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Staff sign-out": {
+      "main": [
+        [
+          {
+            "node": "Route logout",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Route logout": {
+      "main": [
+        [
+          {
+            "node": "Validate request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Validate request": {
+      "main": [
+        [
+          {
+            "node": "Automania database",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Automania database": {
+      "main": [
+        [
+          {
+            "node": "Return result",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Return service unavailable",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1",
+    "saveDataSuccessExecution": "none",
+    "saveDataErrorExecution": "none",
+    "saveManualExecutions": false,
+    "saveExecutionProgress": false
+  },
+  "versionId": "ef768ff0-8af2-54a5-a75a-aba38df9a88e"
+}

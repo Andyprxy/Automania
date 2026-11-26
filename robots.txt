@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-
-# Sitemap Location
+Disallow: /_setup/
 Sitemap: https://automania.cloud/sitemap.xml

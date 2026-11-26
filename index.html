@@ -1,454 +1,250 @@
-<!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Automania | Premium AI & Automation Agency</title>
-    
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-    
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        appleGreyBg: '#f5f5f7',
-                        appleGrey: '#86868b',
-                        appleBlack: '#1d1d1f',
-                        appleBlue: '#0071e3',
-                        skyBlue: '#00AEEF',
-                        deepPurple: '#5b21b6', 
-                        neonGreen: '#10b981',
-                    },
-                    fontFamily: {
-                        sans: ['-apple-system', 'BlinkMacSystemFont', '"SF Pro Display"', 'sans-serif'],
-                    }
-                }
-            }
-        }
-    </script>
-
-    <style>
-        body { 
-            background-color: #fbfbfd; 
-            color: #1d1d1f; 
-            -webkit-font-smoothing: antialiased;
-        }
-
-        /* Glassmorphism Navigation & General Panels */
-        .glass-panel {
-            background: rgba(255, 255, 255, 0.65); 
-            backdrop-filter: saturate(180%) blur(25px);
-            -webkit-backdrop-filter: saturate(180%) blur(25px); 
-            border: 1px solid rgba(255, 255, 255, 0.9);
-            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.04), inset 0 0 0 1px rgba(255,255,255,0.5);
-            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-        }
-        
-        .glass-panel:hover {
-            box-shadow: 0 20px 50px rgba(0, 113, 227, 0.08), inset 0 0 0 1px rgba(255,255,255,0.8);
-        }
-
-        /* Ultra-Premium Liquid Glass Boxes */
-        .liquid-glass-box {
-            background: linear-gradient(135deg, rgba(255, 255, 255, 0.6) 0%, rgba(255, 255, 255, 0.2) 100%);
-            backdrop-filter: blur(24px);
-            -webkit-backdrop-filter: blur(24px);
-            border: 1px solid rgba(255, 255, 255, 0.8);
-            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
-            border-radius: 2.5rem;
-            position: relative;
-            overflow: hidden;
-            transition: all 0.4s ease;
-        }
-        
-        .liquid-glass-box::before {
-            content: '';
-            position: absolute;
-            top: 0; left: -150%; width: 50%; height: 100%;
-            background: linear-gradient(to right, transparent, rgba(255,255,255,0.7), transparent);
-            transform: skewX(-25deg);
-            transition: 0.6s ease;
-        }
-        
-        .liquid-glass-box:hover::before {
-            left: 200%;
-        }
-
-        .liquid-glass-box:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 15px 40px 0 rgba(0, 113, 227, 0.15);
-            border-color: rgba(255, 255, 255, 1);
-        }
-
-        /* Glossy Icon Wrappers */
-        .glossy-icon {
-            background: linear-gradient(135deg, rgba(0, 113, 227, 0.1) 0%, rgba(0, 113, 227, 0.02) 100%);
-            border: 1px solid rgba(0, 113, 227, 0.2);
-            box-shadow: inset 0 0 10px rgba(255,255,255,0.5), 0 4px 10px rgba(0, 113, 227, 0.1);
-        }
-
-        /* Form Inputs */
-        .form-input {
-            background: rgba(255, 255, 255, 0.9);
-            border: 1px solid rgba(0,0,0,0.05);
-            transition: all 0.3s ease;
-        }
-        .form-input:focus {
-            outline: none;
-            border-color: #0071e3;
-            box-shadow: 0 0 0 4px rgba(0, 113, 227, 0.1);
-        }
-
-        /* Oval Aesthetics */
-        .oval-card { border-radius: 2.5rem; }
-        .oval-pill { border-radius: 9999px; }
-
-        /* Apple Touch Buttons */
-        .btn-primary {
-            background: linear-gradient(135deg, #0071e3, #4338ca); color: white;
-            box-shadow: 0 4px 15px rgba(0, 113, 227, 0.3); transition: all 0.3s ease;
-        }
-        .btn-primary:hover {
-            transform: translateY(-2px); box-shadow: 0 8px 25px rgba(0, 113, 227, 0.4);
-        }
-        
-        .btn-secondary {
-            background: rgba(255,255,255,0.8); color: #1d1d1f;
-            border: 1px solid rgba(0,0,0,0.1); backdrop-filter: blur(10px);
-            transition: all 0.3s ease;
-        }
-        .btn-secondary:hover {
-            background: rgba(255,255,255,1); transform: translateY(-2px);
-            box-shadow: 0 8px 20px rgba(0,0,0,0.05);
-        }
-    </style>
-</head>
-<body class="relative overflow-x-hidden">
-
-    <!-- Top Navigation -->
-    <nav class="fixed top-4 md:top-6 left-1/2 transform -translate-x-1/2 w-[95%] md:w-[92%] max-w-6xl glass-panel oval-pill px-5 md:px-6 py-3 md:py-4 flex justify-between items-center z-50">
-        <div class="flex items-center gap-3 cursor-pointer">
-            <span class="font-bold text-lg md:text-xl tracking-tight text-appleBlack">Automania</span>
+<!doctype html>
+<html lang="en-ZA">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1"><title>Business Automation &amp; Custom Software in South Africa | Automania</title>
+    <meta name="description" content="Automania applies industrial engineering, workflow automation and custom software to simplify administration, approvals and business operations in South Africa.">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="icon" type="image/png" sizes="48x48" href="assets/icons/favicon-48.png">
+    <link rel="icon" sizes="any" href="assets/icons/favicon.ico">
+    <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+    <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/css/site.css">
+    <link rel="canonical" href="https://automania.cloud/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Automania">
+    <meta property="og:locale" content="en_ZA">
+    <meta property="og:title" content="Business Automation &amp; Custom Software in South Africa | Automania">
+    <meta property="og:description" content="Automania applies industrial engineering, workflow automation and custom software to simplify administration, approvals and business operations in South Africa.">
+    <meta property="og:url" content="https://automania.cloud/">
+    <meta property="og:image" content="https://automania.cloud/assets/images/share.jpg">
+    <meta property="og:image:alt" content="Automania, South African industrial engineering and digital systems consultancy">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://automania.cloud/#company","name":"Automania","url":"https://automania.cloud/","logo":"https://automania.cloud/assets/icons/icon-512.png","email":"info@automania.cloud","telephone":"+27616520417","areaServed":{"@type":"Country","name":"South Africa"}},{"@type":"WebPage","@id":"https://automania.cloud/#page","url":"https://automania.cloud/","name":"Business Automation & Custom Software in South Africa","description":"Automania applies industrial engineering, workflow automation and custom software to simplify administration, approvals and business operations in South Africa.","publisher":{"@id":"https://automania.cloud/#company"}}]}</script>
+    <script type="module" src="assets/js/main.js"></script>
+    <script type="module" src="assets/js/lab.js"></script>
+  </head>
+  <body><a href="#main" class="skip">Skip to content</a>
+    <header class="ribbon">
+      <div class="wrap nav-inner">
+        <a href="./" class="brand" aria-label="Automania home"><img src="assets/logos/automania.webp" alt="Automania" class="brand-logo" width="550" height="207"></a>
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="main-navigation"><svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg><span>Menu</span></button>
+        <nav id="main-navigation" class="main-nav" aria-label="Main navigation">
+          <a href="./" class="nav-link" aria-current="page">Home</a>
+          <a href="solutions/" class="nav-link">Solutions</a>
+          <a href="services/" class="nav-link">Services</a>
+          <a href="our-approach/" class="nav-link">Our Approach</a>
+          <a href="our-work/" class="nav-link">Our Work</a>
+          <a href="our-background/" class="nav-link">Our Background</a>
+          <a href="contact/" class="nav-link">Contact</a>
+          <a href="studio/" class="studio-entry"><svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Studio</a>
+          <a href="start-a-project/" class="btn primary">Start a project</a></nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="hero">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <p class="kicker"><span class="kline" aria-hidden="true"></span>Industrial engineering &amp; software</p>
+            <h1>Less admin.<br><em>More business.</em></h1>
+            <p>We map how your team works, then build the software, portals and automations that take repetitive work off their hands.</p>
+            <div class="actions">
+              <a href="solutions/" class="btn primary">Explore solutions</a>
+              <a href="start-a-project/" class="btn secondary">Start a project</a></div>
+          </div>
+          <figure class="hero-visual">
+            <picture>
+              <source media="(max-width: 580px)" srcset="assets/images/device-operations-small.webp"><img src="assets/images/device-operations.webp" width="1560" height="1024" decoding="async" fetchpriority="high" alt="A silver laptop shows the Automania operations overview with a sample service quotation open for approval on a phone."></picture>
+            <figcaption><span></span>Operations workspace <i>·</i> Illustrative preview</figcaption>
+          </figure>
         </div>
-        <!-- Hidden on Mobile, Flex on Tablet (md) and Desktop -->
-        <div class="hidden md:flex gap-6 lg:gap-8 items-center">
-            <a href="#what-is-automania" class="text-appleGrey text-xs lg:text-sm font-medium hover:text-appleBlack transition">What is Automania?</a>
-            <a href="#who-uses" class="text-appleGrey text-xs lg:text-sm font-medium hover:text-appleBlack transition">Who Uses Us</a>
-            <a href="#why-choose" class="text-appleGrey text-xs lg:text-sm font-medium hover:text-appleBlack transition">Why Automania</a>
-            <a href="#network" class="text-appleGrey text-xs lg:text-sm font-medium hover:text-appleBlack transition">Trusted Network</a>
+      </section>
+      <section class="brandstrip" aria-label="Selected portfolio projects">
+        <div class="wrap brandstrip-inner">
+          <h2>Selected <br>project work</h2>
+          <ul>
+            <li><a href="our-work/billion-group/"><img src="assets/logos/billion.webp" alt="Billion Group" class="partner partner-billion" width="125" height="53" loading="lazy" decoding="async"></a></li>
+            <li><a href="our-work/rezflow/"><img src="assets/logos/rezflow.webp" alt="RezFlow" class="partner partner-rezflow" width="125" height="53" loading="lazy" decoding="async"></a></li>
+            <li><a href="our-work/sh-consulting/"><img src="assets/logos/sh.webp" alt="S&amp;H Consulting" class="partner partner-sh" width="125" height="53" loading="lazy" decoding="async"></a></li>
+            <li><a href="our-work/arise/"><img src="assets/logos/arise.webp" alt="Arise Operations and Projects" class="partner partner-arise" width="125" height="53" loading="lazy" decoding="async"></a></li>
+            <li><a href="our-work/360-quality-solutions/"><img src="assets/logos/360.webp" alt="360 Quality Solutions" class="partner partner-360" width="125" height="53" loading="lazy" decoding="async"></a></li>
+          </ul>
         </div>
-        <a href="#contact" class="btn-primary px-4 md:px-6 py-2 oval-pill text-xs md:text-sm font-bold tracking-wide">Initiate Audit</a>
-    </nav>
-
-    <!-- Hero Section -->
-    <section class="relative min-h-[95vh] flex flex-col items-center justify-center text-center px-4 sm:px-6 overflow-hidden">
-        
-        <!-- High-End Background Image & Overlay -->
-        <div class="absolute inset-0 w-full h-full z-[-2]">
-            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=2564&auto=format&fit=crop" alt="Premium Abstract Tech" class="w-full h-full object-cover">
+      </section>
+      <section class="section pale">
+        <div class="wrap ">
+          <div class="split-head">
+            <div class="section-head">
+              <p class="kicker"><span class="kline" aria-hidden="true"></span>Inside a workflow</p>
+              <h2>What’s slowing your team down?</h2>
+              <p class="lead">See what changes when a request, its decision and its history share one record.</p>
+            </div>
+            <a href="experience/" class="text-link">Open the workflow demo</a></div>
+          <div class="lab" data-lab>
+            <fieldset class="segmented">
+              <legend class="sr">Choose an example workflow</legend><label><input type="radio" name="workflow" value="approvals" checked><span>Approvals</span></label><label><input type="radio" name="workflow" value="documents"><span>Documents</span></label><label><input type="radio" name="workflow" value="inventory"><span>Inventory</span></label></fieldset>
+            <div class="lab-body">
+              <div class="lab-story">
+                <p class="small-label">The handoff</p>
+                <h3 data-lab-title>Give an approval a clear owner.</h3>
+                <p data-lab-story>A request arrives by email. Someone forwards it, then follows up to find out who signed off.</p>
+                <p class="small-label">Connected workflow</p>
+                <ol class="lab-steps" data-lab-steps>
+                  <li>Capture the request once</li>
+                  <li>Route it to a reviewer</li>
+                  <li>Record the decision</li>
+                </ol>
+              </div>
+              <div class="sim">
+                <div class="sim-bar"><span class="sim-icon"><svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 8 9-5 9 5-9 5zM3 12l9 5 9-5M3 16l9 5 9-5"/></svg></span><b>Operations workspace</b><span class="sim-note">Demo</span></div>
+                <div class="sim-inner">
+                  <div class="sim-meta"><span data-sim-id>REQUEST / REQ-104</span><span class="status" data-sim-status>In review</span></div>
+                  <h4 data-sim-title>Supply order request</h4>
+                  <div class="sim-fields" data-sim-fields></div>
+                  <div class="sim-event" data-sim-event aria-live="polite">Awaiting the operations lead’s decision.</div>
+                  <div class="sim-action">
+                    <button type="button" class="btn primary slim" data-sim-action>Approve request</button>
+                    <button type="button" class="plain" data-sim-reset hidden>Reset example</button></div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
-        <!-- Gradient Fade -->
-        <div class="absolute inset-0 bg-gradient-to-b from-black/20 via-white/50 to-[#fbfbfd] z-[-1]"></div>
-        
-        <!-- Hero Content -->
-        <div class="relative z-10 max-w-5xl mx-auto flex flex-col items-center pt-24 md:pt-20">
-            
-            <h1 class="text-5xl sm:text-6xl md:text-7xl lg:text-[6rem] font-bold tracking-tighter leading-[1.05] mb-6 md:mb-8 text-black mix-blend-overlay opacity-90 drop-shadow-sm px-2">
-                Where operations <br>achieve flow.
-            </h1>
-            
-            <p class="text-base sm:text-lg md:text-xl text-appleBlack max-w-3xl leading-relaxed mb-8 md:mb-10 font-medium bg-white/40 md:bg-white/30 backdrop-blur-md p-6 md:p-8 rounded-3xl border border-white/50 shadow-lg mx-4 md:mx-0">
-                Founded by industrial and systems engineers, Automania builds premium digital environments engineered strictly for measurable ROI. We merge modern automation with legacy infrastructure to drive unprecedented operational efficiency.
-            </p>
-            
-            <div class="flex gap-4 mt-2 md:mt-4">
-                <a href="#what-is-automania" class="btn-primary px-8 md:px-10 py-3 md:py-4 oval-pill text-sm md:text-lg font-semibold">Explore the Ecosystem</a>
-            </div>
+      </section>
+      <section class="section ">
+        <div class="wrap ">
+          <div class="cols">
+            <div>
+              <div class="section-head">
+                <p class="kicker"><span class="kline" aria-hidden="true"></span>Our services</p>
+                <h2>Start with the work<br>you want to improve.</h2>
+                <p class="lead">From a first business website to a multi-branch operating system, the scope follows the process.</p>
+              </div>
+              <a href="services/" class="text-link">Compare all six services</a></div>
+            <div class="service-list">
+              <a href="services/digital-business/" class="service-item"><span class="service-icon"><svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5h7l2 2h9v12H3z"/></svg></span><span><strong>Digital Business</strong><small>Connect your website to the records and documents behind it.</small></span><span class="detail-ind">View</span></a>
+              <a href="services/business-automation/" class="service-item"><span class="service-icon"><svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5H5v5m7-5h7v5"/></svg></span><span><strong>Business Automation</strong><small>Move requests, approvals and notifications between the right people.</small></span><span class="detail-ind">View</span></a>
+              <a href="services/intelligent-business-systems/" class="service-item"><span class="service-icon"><svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 8 9-5 9 5-9 5zM3 12l9 5 9-5M3 16l9 5 9-5"/></svg></span><span><strong>Intelligent Business Systems</strong><small>Bring operational records, teams and management reporting together.</small></span><span class="detail-ind">View</span></a></div>
+          </div>
         </div>
-    </section>
-
-    <!-- What is Automania? (Solid White Background Break) -->
-    <section id="what-is-automania" class="py-20 md:py-24 px-4 sm:px-6 bg-white relative z-10">
-        <!-- Tablet (md) triggers flex-row for a PC-like clean UI -->
-        <div class="max-w-7xl mx-auto glass-panel oval-card p-6 sm:p-10 md:p-12 lg:p-16 flex flex-col md:flex-row gap-10 md:gap-12 lg:gap-16 items-center w-[95%] md:w-full mx-auto">
-            <div class="flex-1 text-center md:text-left">
-                <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-appleBlack mb-3 md:mb-4">What is Automania?</h2>
-                <h4 class="text-lg md:text-xl font-semibold text-appleBlue mb-4 md:mb-6">One Ecosystem. Every Operational Step.</h4>
-                <div class="text-appleGrey space-y-4 md:space-y-5 leading-relaxed mb-6 md:mb-8 text-sm md:text-base text-left">
-                    <p>Automania is an end-to-end automation and digital architecture agency designed specifically for forward-thinking enterprises, civil laboratories, and manufacturing facilities.</p>
-                    <p>From live inventory telemetry and data verification through to legacy VBA bridging and secure n8n workflows, Automania connects every stakeholder through one seamless, liquid-glass cloud environment.</p>
-                    <p>Instead of managing multiple fragmented tools, businesses gain complete visibility and Lean Six Sigma efficiency across their entire operational lifecycle.</p>
-                </div>
-                <div class="flex flex-col sm:flex-row gap-3 md:gap-4 justify-center md:justify-start">
-                    <a href="#who-uses" class="btn-primary px-6 py-3 oval-pill text-sm font-bold text-center">Find out more</a>
-                    <a href="#contact" class="btn-secondary px-6 py-3 oval-pill text-sm font-bold flex items-center justify-center gap-2">
-                        <i class="fas fa-question-circle text-appleGrey"></i> FAQs
-                    </a>
-                </div>
+      </section>
+      <section class="section pale">
+        <div class="wrap ">
+          <div class="split-head">
+            <div class="section-head">
+              <p class="kicker"><span class="kline" aria-hidden="true"></span>Selected work</p>
+              <h2>Systems in practice.</h2>
             </div>
-            <div class="flex-1 w-full flex justify-center mt-6 md:mt-0">
-                <div class="relative w-full rounded-3xl p-1.5 md:p-2 bg-gradient-to-tr from-appleBlue/20 to-transparent shadow-2xl">
-                    <img src="automaniahero.png" alt="Automania Dashboard Interface" class="w-full h-auto rounded-[1.25rem] md:rounded-[1.5rem] object-cover border border-white">
-                </div>
-            </div>
+            <a href="our-work/" class="text-link">View the portfolio</a></div>
+          <div class="work-grid">
+            <a href="our-work/360-quality-solutions/" class="work-card" data-case="Documents" data-kind="Portfolio project">
+              <div class="work-art work-360">
+                <div class="screen-shell"><span class="screen-bar" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <img src="assets/images/case-360.webp" alt="360 Quality Solutions interface preview" class="" width="900" height="560" loading="lazy" decoding="async"></div>
+              </div>
+              <div class="card-meta"><span>Documents</span><span>Portfolio project</span></div>
+              <h3>360 Quality Solutions</h3>
+              <p>From client scope to a branded quotation.</p></a>
+            <a href="our-work/rezflow/" class="work-card" data-case="Service portals" data-kind="Portfolio project">
+              <div class="work-art work-rezflow">
+                <div class="screen-shell"><span class="screen-bar" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <img src="assets/images/case-rezflow.webp" alt="RezFlow interface preview" class="" width="900" height="560" loading="lazy" decoding="async"></div>
+              </div>
+              <div class="card-meta"><span>Service portals</span><span>Portfolio project</span></div>
+              <h3>RezFlow</h3>
+              <p>A shared route for residence requests.</p></a>
+            <a href="our-work/dinaledi/" class="work-card" data-case="Inventory" data-kind="Portfolio project">
+              <div class="work-art work-dinaledi">
+                <div class="screen-shell"><span class="screen-bar" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <img src="assets/images/case-dinaledi.webp" alt="Dinaledi Composite Engineering interface preview" class="" width="900" height="560" loading="lazy" decoding="async"></div>
+              </div>
+              <div class="card-meta"><span>Inventory</span><span>Portfolio project</span></div>
+              <h3>Dinaledi Composite Engineering</h3>
+              <p>Follow materials from receipt to issue.</p></a></div>
+          <details class="more-projects">
+            <summary>More project work</summary>
+            <div>
+              <a href="our-work/magle-signs/" class="additional-case"><span class="additional-marks"><img src="assets/logos/magle.webp" alt="" class="" width="84" height="40" loading="lazy" decoding="async"></span><span><small>Portfolio project</small><strong>Magle Signs and Fabrications</strong></span></a>
+              <a href="our-work/residence-questionnaires/" class="additional-case"><span class="additional-marks"><img src="assets/logos/phumelela.webp" alt="" class="" width="84" height="40" loading="lazy" decoding="async"><img src="assets/logos/ekaya.webp" alt="" class="" width="84" height="40" loading="lazy" decoding="async"></span><span><small>Residence project</small><strong>Phumelela and eKaya</strong></span></a>
+              <a href="our-work/matjokane/" class="additional-case"><span class="additional-marks"><img src="assets/logos/matjokane.webp" alt="" class="" width="84" height="40" loading="lazy" decoding="async"></span><span><small>Proposal and prototype</small><strong>Matjokane Funeral Services</strong></span></a></div>
+          </details>
         </div>
-    </section>
-
-    <!-- Who uses Automania? (Soft Grey Background Break) -->
-    <section id="who-uses" class="py-20 md:py-24 px-4 sm:px-6 bg-appleGreyBg relative z-10">
-        <div class="max-w-7xl mx-auto">
-            <div class="text-center mb-12 md:mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-appleBlack">Who uses Automania?</h2>
-                <p class="text-appleGrey mt-3 md:mt-4 text-base md:text-lg">Engineered for diverse, high-stakes operational sectors.</p>
+      </section>
+      <section class="section ">
+        <div class="wrap ">
+          <div class="section-head">
+            <p class="kicker"><span class="kline" aria-hidden="true"></span>Our approach</p>
+            <h2>Good automation starts<br>with a better process.</h2>
+          </div>
+          <div class="process-strip">
+            <div><svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg>
+              <h3>Understand</h3>
+              <p>Follow one real request from start to finish.</p>
             </div>
-            
-            <!-- Mobile: 1 col (constrained width), Tablet (md): 3 col, Desktop (lg): 5 col -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
-                
-                <!-- Cards have max-w-[340px] on mobile so they don't stretch fully edge-to-edge, looking elegant -->
-                <div class="w-[90%] sm:w-full max-w-[340px] sm:max-w-none mx-auto glass-panel oval-card p-6 md:p-8 text-center flex flex-col items-center hover:-translate-y-2 transition duration-300 bg-white/60">
-                    <div class="w-14 h-14 md:w-16 md:h-16 rounded-full glossy-icon flex items-center justify-center mb-4 md:mb-6 text-appleBlue text-xl md:text-2xl">
-                        <i class="fas fa-rocket"></i>
-                    </div>
-                    <h4 class="text-base md:text-lg font-bold text-appleBlack mb-2 md:mb-3">Startups</h4>
-                    <p class="text-xs md:text-sm text-appleGrey leading-relaxed">Establish a premium digital presence, scale custom websites rapidly, and architect core operational systems from day one.</p>
-                </div>
-
-                <div class="w-[90%] sm:w-full max-w-[340px] sm:max-w-none mx-auto glass-panel oval-card p-6 md:p-8 text-center flex flex-col items-center hover:-translate-y-2 transition duration-300 bg-white/60">
-                    <div class="w-14 h-14 md:w-16 md:h-16 rounded-full glossy-icon flex items-center justify-center mb-4 md:mb-6 text-appleBlue text-xl md:text-2xl">
-                        <i class="fas fa-microchip"></i>
-                    </div>
-                    <h4 class="text-base md:text-lg font-bold text-appleBlack mb-2 md:mb-3">Manufacturing</h4>
-                    <p class="text-xs md:text-sm text-appleGrey leading-relaxed">Implement live tracking telemetry, inventory optimization, and automated task sequencing on the factory floor.</p>
-                </div>
-                
-                <div class="w-[90%] sm:w-full max-w-[340px] sm:max-w-none mx-auto glass-panel oval-card p-6 md:p-8 text-center flex flex-col items-center hover:-translate-y-2 transition duration-300 bg-white/60">
-                    <div class="w-14 h-14 md:w-16 md:h-16 rounded-full glossy-icon flex items-center justify-center mb-4 md:mb-6 text-appleBlue text-xl md:text-2xl">
-                        <i class="fas fa-city"></i>
-                    </div>
-                    <h4 class="text-base md:text-lg font-bold text-appleBlack mb-2 md:mb-3">Property Tech</h4>
-                    <p class="text-xs md:text-sm text-appleGrey leading-relaxed">Automate student accommodation onboarding, digital lease signing, and real-time maintenance snag tracking.</p>
-                </div>
-                
-                <div class="w-[90%] sm:w-full max-w-[340px] sm:max-w-none mx-auto glass-panel oval-card p-6 md:p-8 text-center flex flex-col items-center hover:-translate-y-2 transition duration-300 bg-white/60">
-                    <div class="w-14 h-14 md:w-16 md:h-16 rounded-full glossy-icon flex items-center justify-center mb-4 md:mb-6 text-appleBlue text-xl md:text-2xl">
-                        <i class="fas fa-flask-vial"></i>
-                    </div>
-                    <h4 class="text-base md:text-lg font-bold text-appleBlack mb-2 md:mb-3">Civil Labs</h4>
-                    <p class="text-xs md:text-sm text-appleGrey leading-relaxed">Ensure total data compliance with immutable legacy VBA bridging and secured digital testing logs.</p>
-                </div>
-                
-                <div class="w-[90%] sm:w-full max-w-[340px] sm:max-w-none mx-auto glass-panel oval-card p-6 md:p-8 text-center flex flex-col items-center hover:-translate-y-2 transition duration-300 bg-white/60">
-                    <div class="w-14 h-14 md:w-16 md:h-16 rounded-full glossy-icon flex items-center justify-center mb-4 md:mb-6 text-appleBlue text-xl md:text-2xl">
-                        <i class="fas fa-layer-group"></i>
-                    </div>
-                    <h4 class="text-base md:text-lg font-bold text-appleBlack mb-2 md:mb-3">Operations</h4>
-                    <p class="text-xs md:text-sm text-appleGrey leading-relaxed">Monitor complex triage workflows and governance through pristine, real-time glassmorphic UI dashboards.</p>
-                </div>
-
+            <div><svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5H5v5m7-5h7v5"/></svg>
+              <h3>Engineer</h3>
+              <p>Remove duplicate steps and define ownership.</p>
             </div>
+            <div><svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h4l3 6 4-12 2 6h3"/></svg>
+              <h3>Automate</h3>
+              <p>Let rules handle predictable, repetitive work.</p>
+            </div>
+            <div><svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 8 9-5 9 5-9 5zM3 12l9 5 9-5M3 16l9 5 9-5"/></svg>
+              <h3>Integrate</h3>
+              <p>Connect forms, records, documents and alerts.</p>
+            </div>
+            <div><svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v17h18M7 15l4-5 3 2 6-7"/></svg>
+              <h3>Optimise</h3>
+              <p>Measure the result and adjust the process.</p>
+            </div>
+          </div>
+          <a href="our-approach/" class="text-link">Explore our delivery method</a></div>
+      </section>
+      <section class="conversion">
+        <div class="wrap ">
+          <div class="conversion-inner">
+            <div>
+              <p class="kicker"><span class="kline" aria-hidden="true"></span>Work with Automania</p>
+              <h2>Where does work slow down?</h2>
+              <p>Bring one everyday process. We’ll look at where it waits, what gets copied and which change is worth making first.</p>
+            </div>
+            <div class="conversion-actions">
+              <a href="start-a-project/" class="btn primary">Start a project</a>
+              <div>
+                <a href="mailto:info@automania.cloud" class="text-link">Email us</a>
+                <a href="https://wa.me/27616520417" class="text-link">WhatsApp</a></div>
+            </div>
+          </div>
         </div>
-    </section>
-
-    <!-- Why Institutions Choose Automania? -->
-    <section id="why-choose" class="py-20 md:py-24 px-4 sm:px-6 bg-white relative z-10 overflow-hidden">
-        
-        <div class="absolute right-0 top-1/2 -translate-y-1/2 w-[20rem] md:w-[30rem] h-[20rem] md:h-[30rem] bg-appleBlue/10 rounded-full blur-[60px] md:blur-[80px] -z-10 pointer-events-none"></div>
-        <div class="absolute right-10 md:right-[20%] bottom-0 w-60 md:w-80 h-60 md:h-80 bg-deepPurple/10 rounded-full blur-[50px] md:blur-[60px] -z-10 pointer-events-none"></div>
-
-        <!-- Tablet (md) triggers flex-row to ensure PC-like look -->
-        <div class="max-w-7xl mx-auto flex flex-col md:flex-row gap-12 md:gap-16 items-center">
-            
-            <div class="flex-1 order-1 relative z-10 text-center md:text-left w-full px-2 md:px-0">
-                <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight text-appleBlack mb-4 md:mb-6">Why Enterprises Choose Automania?</h2>
-                <p class="text-base md:text-lg text-appleGrey leading-relaxed mb-6 md:mb-8">
-                    We do not charge hourly; we charge for the permanent ROI we engineer into your business. By applying rigorous industrial engineering methodologies to bespoke web development, we completely replace operational friction with seamless, automated systems.
-                </p>
-                <a href="#contact" class="btn-primary px-6 md:px-8 py-3 oval-pill text-sm font-bold inline-block">Initiate an Audit</a>
-            </div>
-
-            <div class="flex-1 w-full order-2 relative z-10">
-                <!-- Mobile: 1 col (constrained width), Tablet (md): 2 col -->
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
-                    
-                    <div class="w-[90%] md:w-full max-w-[340px] md:max-w-none mx-auto liquid-glass-box p-6 md:p-8 flex flex-col gap-3 md:gap-4 text-center md:text-left items-center md:items-start">
-                        <div class="w-10 h-10 md:w-12 md:h-12 rounded-full glossy-icon flex items-center justify-center text-appleBlue shrink-0">
-                            <i class="fas fa-eye text-lg md:text-xl"></i>
-                        </div>
-                        <h4 class="font-bold text-appleBlack text-base md:text-lg">Complete Visibility</h4>
-                        <p class="text-xs md:text-sm text-appleGrey leading-relaxed">Know exactly where every asset, process, and bottleneck stands with live visual KPIs.</p>
-                    </div>
-
-                    <div class="w-[90%] md:w-full max-w-[340px] md:max-w-none mx-auto liquid-glass-box p-6 md:p-8 flex flex-col gap-3 md:gap-4 text-center md:text-left items-center md:items-start">
-                        <div class="w-10 h-10 md:w-12 md:h-12 rounded-full glossy-icon flex items-center justify-center text-appleBlue shrink-0">
-                            <i class="fas fa-shield-alt text-lg md:text-xl"></i>
-                        </div>
-                        <h4 class="font-bold text-appleBlack text-base md:text-lg">Lean Governance</h4>
-                        <p class="text-xs md:text-sm text-appleGrey leading-relaxed">Rooted in Lean Six Sigma to improve compliance via automated workflows and digital approvals.</p>
-                    </div>
-
-                    <div class="w-[90%] md:w-full max-w-[340px] md:max-w-none mx-auto liquid-glass-box p-6 md:p-8 flex flex-col gap-3 md:gap-4 text-center md:text-left items-center md:items-start">
-                        <div class="w-10 h-10 md:w-12 md:h-12 rounded-full glossy-icon flex items-center justify-center text-appleBlue shrink-0">
-                            <i class="fas fa-bolt text-lg md:text-xl"></i>
-                        </div>
-                        <h4 class="font-bold text-appleBlack text-base md:text-lg">Systemic Efficiency</h4>
-                        <p class="text-xs md:text-sm text-appleGrey leading-relaxed">Drastically reduce manual data entry and turnaround times with custom n8n webhooks.</p>
-                    </div>
-
-                    <div class="w-[90%] md:w-full max-w-[340px] md:max-w-none mx-auto liquid-glass-box p-6 md:p-8 flex flex-col gap-3 md:gap-4 text-center md:text-left items-center md:items-start">
-                        <div class="w-10 h-10 md:w-12 md:h-12 rounded-full glossy-icon flex items-center justify-center text-appleBlue shrink-0">
-                            <i class="fas fa-magic text-lg md:text-xl"></i>
-                        </div>
-                        <h4 class="font-bold text-appleBlack text-base md:text-lg">Frictionless UX</h4>
-                        <p class="text-xs md:text-sm text-appleGrey leading-relaxed">Drive internal adoption faster through highly polished, Apple-inspired frontend environments.</p>
-                    </div>
-                </div>
-            </div>
-            
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="wrap footer-grid">
+        <div>
+          <a href="./" class="brand" aria-label="Automania home"><img src="assets/logos/automania.webp" alt="Automania" class="brand-logo" width="550" height="207"></a>
+          <p>Industrial engineering, automation and custom software.<br>South Africa</p>
         </div>
-    </section>
-
-    <!-- Trusted Network -->
-    <section id="network" class="py-20 md:py-24 px-4 sm:px-6 bg-appleGreyBg relative z-10 border-t border-gray-200/50">
-        <div class="max-w-7xl mx-auto">
-            <div class="text-center mb-12 md:mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-appleBlack">Trusted Network</h2>
-                <p class="text-appleGrey mt-2 md:mt-3 text-base md:text-lg">Integrating systems across diverse operational sectors.</p>
-            </div>
-            
-            <div class="flex flex-wrap justify-center gap-8 md:gap-14 items-center">
-                <!-- Circular Image Frames -->
-                <div class="flex flex-col items-center group w-1/3 sm:w-auto">
-                    <div class="w-20 h-20 md:w-28 md:h-28 rounded-full overflow-hidden border-4 border-white shadow-[0_10px_25px_rgba(0,0,0,0.1)] mb-3 md:mb-4 transform group-hover:-translate-y-2 group-hover:shadow-[0_15px_35px_rgba(0,113,227,0.2)] transition duration-300">
-                        <img src="automania_cloud.jpg" alt="Automania Cloud" class="w-full h-full object-cover">
-                    </div>
-                    <span class="text-xs md:text-sm font-bold text-appleBlack tracking-wide text-center">Automania Cloud</span>
-                </div>
-                <div class="flex flex-col items-center group w-1/3 sm:w-auto">
-                    <div class="w-20 h-20 md:w-28 md:h-28 rounded-full overflow-hidden border-4 border-white shadow-[0_10px_25px_rgba(0,0,0,0.1)] mb-3 md:mb-4 transform group-hover:-translate-y-2 group-hover:shadow-[0_15px_35px_rgba(0,113,227,0.2)] transition duration-300">
-                        <img src="sh_consulting.jpg" alt="SH Consulting" class="w-full h-full object-cover">
-                    </div>
-                    <span class="text-xs md:text-sm font-bold text-appleBlack tracking-wide text-center">SH Consulting</span>
-                </div>
-                <div class="flex flex-col items-center group w-1/3 sm:w-auto">
-                    <div class="w-20 h-20 md:w-28 md:h-28 rounded-full overflow-hidden border-4 border-white shadow-[0_10px_25px_rgba(0,0,0,0.1)] mb-3 md:mb-4 transform group-hover:-translate-y-2 group-hover:shadow-[0_15px_35px_rgba(0,113,227,0.2)] transition duration-300">
-                        <img src="arise_operations.jpg" alt="Arise Operations" class="w-full h-full object-cover">
-                    </div>
-                    <span class="text-xs md:text-sm font-bold text-appleBlack tracking-wide text-center">Arise Operations</span>
-                </div>
-                <div class="flex flex-col items-center group w-1/3 sm:w-auto">
-                    <div class="w-20 h-20 md:w-28 md:h-28 rounded-full overflow-hidden border-4 border-white shadow-[0_10px_25px_rgba(0,0,0,0.1)] mb-3 md:mb-4 transform group-hover:-translate-y-2 group-hover:shadow-[0_15px_35px_rgba(0,113,227,0.2)] transition duration-300">
-                        <img src="rezflow.jpg" alt="RezFlow" class="w-full h-full object-cover">
-                    </div>
-                    <span class="text-xs md:text-sm font-bold text-appleBlack tracking-wide text-center">RezFlow</span>
-                </div>
-                <div class="flex flex-col items-center group w-1/3 sm:w-auto">
-                    <div class="w-20 h-20 md:w-28 md:h-28 rounded-full overflow-hidden border-4 border-white shadow-[0_10px_25px_rgba(0,0,0,0.1)] mb-3 md:mb-4 transform group-hover:-translate-y-2 group-hover:shadow-[0_15px_35px_rgba(0,113,227,0.2)] transition duration-300">
-                        <img src="makarapa_day.jpg" alt="Makarapa Day" class="w-full h-full object-cover">
-                    </div>
-                    <span class="text-xs md:text-sm font-bold text-appleBlack tracking-wide text-center">Makarapa Day</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Ready to Transform / Contact Section -->
-    <section id="contact" class="py-20 md:py-24 px-4 sm:px-6 relative z-10 bg-gradient-to-b from-[#fbfbfd] to-[#eef2f6]">
-        <div class="max-w-4xl mx-auto flex flex-col items-center">
-            
-            <div class="text-center mb-10 md:mb-12 px-2 md:px-0">
-                <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight text-appleBlack mb-4 md:mb-6">Ready to transform your operational workflows?</h2>
-                <p class="text-base md:text-lg text-appleGrey leading-relaxed max-w-2xl mx-auto">
-                    See how Automania simplifies custom automation, legacy integration, and secure data logging from one intelligent platform. Contact us to initiate your system audit.
-                </p>
-            </div>
-
-            <!-- WhatsApp Chat Pill Button -->
-            <a href="https://wa.me/27616520417?text=Hello%20Automania!%20I'd%20like%20to%20discuss%20automating%20my%20operations." target="_blank" class="mb-6 md:mb-8 inline-flex items-center gap-2 px-6 py-3 bg-white rounded-full shadow-md hover:shadow-xl transition transform hover:-translate-y-1 border border-gray-100 text-appleBlack font-bold text-xs md:text-sm">
-                <i class="fab fa-whatsapp text-neonGreen text-lg md:text-xl"></i> Chat on WhatsApp
-            </a>
-
-            <!-- Form Card with constraints for mobile to not fill the screen completely -->
-            <div class="w-[92%] sm:w-full max-w-4xl bg-white/90 backdrop-blur-2xl rounded-[1.5rem] md:rounded-[2rem] p-6 md:p-10 shadow-[0_20px_50px_rgba(0,0,0,0.06)] border border-white mx-auto">
-                <form action="mailto:info@automania.cloud" method="POST" enctype="text/plain" class="space-y-5 md:space-y-6">
-                    
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-6">
-                        <div class="flex flex-col">
-                            <label class="text-[10px] md:text-[11px] font-bold text-appleBlack uppercase tracking-widest mb-1.5 md:mb-2 ml-1">Your Name</label>
-                            <input type="text" name="Name" placeholder="John Doe" class="form-input w-full rounded-xl md:rounded-2xl p-3 md:p-4 text-sm text-appleBlack" required>
-                        </div>
-                        <div class="flex flex-col">
-                            <label class="text-[10px] md:text-[11px] font-bold text-appleBlack uppercase tracking-widest mb-1.5 md:mb-2 ml-1">Company</label>
-                            <input type="text" name="Company" placeholder="Organization Name" class="form-input w-full rounded-xl md:rounded-2xl p-3 md:p-4 text-sm text-appleBlack" required>
-                        </div>
-                    </div>
-                    
-                    <div class="flex flex-col">
-                        <label class="text-[10px] md:text-[11px] font-bold text-appleBlack uppercase tracking-widest mb-1.5 md:mb-2 ml-1">Operational Challenge</label>
-                        <textarea name="Challenge" rows="4" placeholder="Briefly describe the processes you want to automate or improve..." class="form-input w-full rounded-xl md:rounded-2xl p-3 md:p-4 text-sm text-appleBlack resize-none" required></textarea>
-                    </div>
-                    
-                    <button type="submit" class="w-full bg-[#1e40af] hover:bg-[#1e3a8a] text-white py-3 md:py-4 rounded-xl md:rounded-2xl text-xs md:text-sm font-bold tracking-widest uppercase shadow-lg transition duration-300 flex justify-center items-center gap-2">
-                        Submit Request <i class="fas fa-paper-plane"></i>
-                    </button>
-                    
-                </form>
-            </div>
-            
-        </div>
-    </section>
-
-    <!-- Dark Footer -->
-    <footer class="bg-[#111111] text-white py-12 md:py-16 px-6 relative z-20 border-t border-gray-900">
-        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-12 text-sm text-center md:text-left">
-            
-            <div class="flex flex-col items-center md:items-start gap-3 md:gap-4">
-                <span class="font-bold text-xl md:text-2xl tracking-tight text-white mb-1 md:mb-2">Automania</span>
-                <p class="text-gray-400 leading-relaxed max-w-xs">
-                    Premium AI & Automation Agency. Engineered for ROI. Seamlessly bridging physical operations and automated digital workflows.
-                </p>
-            </div>
-
-            <div class="flex flex-col items-center md:items-start gap-3 md:gap-4">
-                <h4 class="font-bold text-gray-200 uppercase tracking-widest text-xs mb-1 md:mb-2">Contact</h4>
-                <a href="mailto:info@automania.cloud" class="text-gray-400 hover:text-white transition flex items-center gap-3">
-                    <div class="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center shrink-0"><i class="fas fa-envelope text-appleBlue"></i></div> 
-                    info@automania.cloud
-                </a>
-                <a href="tel:+27616520417" class="text-gray-400 hover:text-white transition flex items-center gap-3">
-                    <div class="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center shrink-0"><i class="fas fa-phone-alt text-appleBlue"></i></div> 
-                    +27 61 652 0417
-                </a>
-                <a href="https://wa.me/27616520417?text=Hello%20Automania!%20I'd%20like%20to%20discuss%20automating%20my%20operations." target="_blank" class="text-gray-400 hover:text-neonGreen transition flex items-center gap-3">
-                    <div class="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center shrink-0"><i class="fab fa-whatsapp text-neonGreen"></i></div> 
-                    WhatsApp Us
-                </a>
-            </div>
-
-            <div class="flex flex-col items-center md:items-start gap-3 md:gap-4">
-                <h4 class="font-bold text-gray-200 uppercase tracking-widest text-xs mb-1 md:mb-2">Location</h4>
-                <div class="text-gray-400 flex items-start gap-3 text-left">
-                    <div class="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center shrink-0 mt-0.5"><i class="fas fa-map-marker-alt text-appleBlue"></i></div>
-                    <span class="pt-1.5 leading-relaxed">
-                        Pretoria<br>
-                        Gauteng<br>
-                        South Africa
-                    </span>
-                </div>
-            </div>
-            
-        </div>
-        
-        <div class="max-w-7xl mx-auto mt-12 md:mt-16 pt-6 md:pt-8 border-t border-white/10 text-[10px] md:text-xs text-gray-500 flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left">
-            <span class="uppercase tracking-widest">© 2026 Automania Digital Agency. Value engineered.</span>
-            <div class="flex gap-4 text-gray-400">
-                <a href="#" class="hover:text-white transition"><i class="fab fa-linkedin text-base md:text-lg"></i></a>
-                <a href="#" class="hover:text-white transition"><i class="fab fa-github text-base md:text-lg"></i></a>
-            </div>
-        </div>
+        <div>
+          <h2>Explore</h2>
+          <a href="solutions/">Solutions</a>
+          <a href="industries/">Industries</a>
+          <a href="services/">Services</a></div>
+        <div>
+          <h2>Company</h2>
+          <a href="our-approach/">Our Approach</a>
+          <a href="our-work/">Our Work</a>
+          <a href="our-background/">Our Background</a></div>
+        <div>
+          <h2>Get in touch</h2>
+          <a href="mailto:info@automania.cloud">info@automania.cloud</a>
+          <a href="https://wa.me/27616520417">WhatsApp</a>
+          <a href="tel:+27616520417">+27 61 652 0417</a></div>
+      </div>
+      <div class="wrap footer-base"><span>© 2026 Automania</span>
+        <div>
+          <a href="privacy/">Privacy</a>
+          <a href="studio/">Automania Studio</a></div>
+      </div>
     </footer>
-
-</body>
+  </body>
 </html>
