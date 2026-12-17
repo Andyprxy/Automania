@@ -6,6 +6,9 @@ if (menu) {
     ribbon.classList.toggle('menu-open', open);
     menu.setAttribute('aria-expanded', String(open));
   };
+  ribbon.querySelector(".main-nav")?.addEventListener("click", event => {
+    if (event.target.closest("a")) setOpen(false);
+  });
   menu.addEventListener('click', () => setOpen(menu.getAttribute('aria-expanded') !== 'true'));
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape' && ribbon.classList.contains('menu-open')) {

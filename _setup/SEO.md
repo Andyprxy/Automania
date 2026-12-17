@@ -4,8 +4,8 @@ Each search intent has one primary page. The site uses South African business te
 
 | Route | Search intent / topic | Page purpose |
 | --- | --- | --- |
-| `/` | South Africa business automation and custom software | Explain the engineering-led offer and send visitors to a relevant workflow. |
-| `/services/` | website design, SaaS and workflow development services | Compare the six engagement types. |
+| `/` | Business email, websites and automation in South Africa | Compare monthly packages and individual services. |
+| `/services/` | website design, SaaS and workflow development services | Link to prices and compare custom projects. |
 | `/solutions/` | administrative process automation, office workflow solutions | Match an operational problem to a service. |
 | `/industries/` | industry-specific business management software | Select an industry-specific application. |
 | `/our-background/` | industrial engineering and operational efficiency consulting South Africa | Explain the foundation in Lean, constraints, value streams and human-centred design. |
@@ -51,3 +51,7 @@ To verify the existing domain in Search Console, select the domain property and 
 Keep the square favicon images and social sharing image accessible to crawlers. The favicon uses the genuine Automania mark, with a 48px browser reference, ICO alternative and touch icon. Search engines decide when and where to display a new favicon or ranking. Review actual queries and conversions in Search Console as content develops. Public analytics are an optional, separately configured service.
 
 [Google Search Central sitemap guide](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap) · [Favicon guidance](https://developers.google.com/search/docs/appearance/favicon-in-search) · [Search Console ownership verification](https://support.google.com/webmasters/answer/9008080)
+
+## After deployment
+
+Check the published homepage title and canonical URL. Submit https://automania.cloud/sitemap.xml in Search Console and request indexing for the homepage. Keep visible prices and the JSON-LD offer catalogue in sync when updating index.html.
